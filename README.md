@@ -1,4 +1,4 @@
-# Uber Ride Data Analysis & Demand Forecast
+# Uber Ride Data Analysis & Demand Forecast 
 
 Hi! This is my second data science assignment where I analyzed a small dataset of Uber rides using Python. The notebook cleans up the ride data, checks for peak hours, calculates basic fare insights, and uses a simple Linear Regression model to predict ride demand for the next two days.
 
